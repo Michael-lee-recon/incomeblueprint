@@ -1,0 +1,11 @@
+This is a placeholder file named "How to make money online.pdf".
+
+Action required: Replace this placeholder with the real PDF file from your workspace named "How to make money online.pdf" (located at the project root) so the site links work correctly.
+
+To replace on Windows PowerShell:
+
+Move-Item -Path "..\..\How to make money online.pdf" -Destination .
+
+Or copy instead if you want to keep the original:
+
+Copy-Item -Path "..\..\How to make money online.pdf" -Destination .

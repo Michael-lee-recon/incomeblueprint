@@ -1,0 +1,11 @@
+This is a placeholder file named "Social media content growth-1.pdf".
+
+Action required: Replace this placeholder with the real PDF file from your workspace named "Social media content growth-1.pdf" (located at the project root) so the site links work correctly.
+
+To replace on Windows PowerShell:
+
+Move-Item -Path "..\..\Social media content growth-1.pdf" -Destination .
+
+Or copy instead if you want to keep the original:
+
+Copy-Item -Path "..\..\Social media content growth-1.pdf" -Destination .
